@@ -1,0 +1,87 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #edf4ef;
+  --color-brand-100: #dce9df;
+  --color-brand-500: #36765b;
+  --color-brand-600: #24563f;
+  --color-brand-700: #173f32;
+  --color-brand-800: #102c23;
+  --color-brand-900: #0c211a;
+
+  --color-gold: #e5c66e;
+  --color-paper: #f6f7f4;
+  --color-ink: #202c25;
+
+  --font-sans: "DM Sans", Arial, sans-serif;
+  --font-display: "Manrope", Arial, sans-serif;
+}
+
+:root {
+  font-family: "DM Sans", Arial, sans-serif;
+  color: #202c25;
+  background: #f6f7f4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Manrope", Arial, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+a,
+button,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 3px solid #36765b;
+  outline-offset: 4px;
+}
+
+::selection {
+  background: #e5c66e;
+  color: #102c23;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#root {
+  min-height: 100vh;
+}
