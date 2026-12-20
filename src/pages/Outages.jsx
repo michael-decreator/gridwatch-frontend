@@ -584,6 +584,21 @@ export default function Outages() {
     const [refreshKey, setRefreshKey] = useState(0);
     const [lastUpdated, setLastUpdated] = useState(null);
 
+    const [summaryAreaInput, setSummaryAreaInput] = useState("");
+    const [summaryPeriodInput, setSummaryPeriodInput] = useState("7days");
+
+    const [summaryScope, setSummaryScope] = useState({
+        area: "",
+        dateRange: "all"
+    });
+
+    const summaryPeriodLabels = {
+        all: "All dates",
+        "24hours": "Last 24 hours",
+        "7days": "Last 7 days",
+        "30days": "Last 30 days"
+    };
+
     const [statsLoading, setStatsLoading] = useState(true);
     const [statsError, setStatsError] = useState(false);
 
@@ -657,6 +672,13 @@ export default function Outages() {
             setStatsLoading(true);
             setStatsError(false);
 
+            setStats({
+                total: null,
+                powerOn: null,
+                outages: null,
+                lowVoltage: null
+            });
+
             try {
                 const requests = [
                     { page: 1, limit: 1 },
@@ -683,7 +705,13 @@ export default function Outages() {
                 const results = await Promise.all(
                     requests.map(params =>
                         api.get("/outages", {
-                            params,
+                            params: {
+                                ...params,
+                                ...(summaryScope.area
+                                    ? { area: summaryScope.area }
+                                    : {}),
+                                dateRange: summaryScope.dateRange
+                            },
                             signal: controller.signal
                         })
                     )
@@ -728,7 +756,7 @@ export default function Outages() {
 
         return () => controller.abort();
 
-    }, [refreshKey]);
+    }, [refreshKey, summaryScope]);
 
     // Retrieve reports using URL filters
     useEffect(() => {
@@ -1061,7 +1089,9 @@ export default function Outages() {
                             </h2>
 
                             <p className="mt-1 text-sm text-slate-500">
-                                All active community reports
+                                {summaryScope.area || "All communities"}
+                                {" · "}
+                                {summaryPeriodLabels[summaryScope.dateRange]}
                             </p>
                         </div>
 
@@ -1080,6 +1110,100 @@ export default function Outages() {
                             Refresh
                         </button>
                     </div>
+
+                    <form
+                        onSubmit={event => {
+                            event.preventDefault();
+
+                            setSummaryScope({
+                                area: summaryAreaInput.trim(),
+                                dateRange: summaryPeriodInput
+                            });
+                        }}
+                        className="mb-5 rounded-xl border border-slate-200 bg-white p-4"
+                    >
+                        <div className="grid gap-3 md:grid-cols-[1fr_180px_auto_auto] md:items-end">
+
+                            <div>
+                                <label
+                                    htmlFor="summary-area"
+                                    className="mb-2 block text-xs font-semibold text-slate-600"
+                                >
+                                    Community or neighbourhood
+                                </label>
+
+                                <input
+                                    id="summary-area"
+                                    type="search"
+                                    value={summaryAreaInput}
+                                    maxLength={150}
+                                    onChange={event =>
+                                        setSummaryAreaInput(event.target.value)
+                                    }
+                                    placeholder="e.g. Madina, Weija or East Legon"
+                                    className="w-full rounded-lg border border-slate-200 px-3 py-3 text-sm outline-none focus:border-brand-500"
+                                />
+                            </div>
+
+                            <div>
+                                <label
+                                    htmlFor="summary-period"
+                                    className="mb-2 block text-xs font-semibold text-slate-600"
+                                >
+                                    Reporting period
+                                </label>
+
+                                <select
+                                    id="summary-period"
+                                    value={summaryPeriodInput}
+                                    onChange={event =>
+                                        setSummaryPeriodInput(event.target.value)
+                                    }
+                                    className="w-full rounded-lg border border-slate-200 bg-white px-3 py-3 text-sm outline-none focus:border-brand-500"
+                                >
+                                    <option value="24hours">
+                                        Last 24 hours
+                                    </option>
+
+                                    <option value="7days">
+                                        Last 7 days
+                                    </option>
+
+                                    <option value="30days">
+                                        Last 30 days
+                                    </option>
+
+                                    <option value="all">
+                                        All dates
+                                    </option>
+                                </select>
+                            </div>
+
+                            <button
+                                type="submit"
+                                className="rounded-lg bg-brand-700 px-4 py-3 text-sm font-bold text-white hover:bg-brand-800"
+                            >
+                                View summary
+                            </button>
+
+                            <button
+                                type="button"
+                                onClick={() => {
+                                    setSummaryAreaInput("");
+                                    setSummaryPeriodInput("7days");
+
+                                    setSummaryScope({
+                                        area: "",
+                                        dateRange: "all"
+                                    });
+                                }}
+                                className="rounded-lg border border-slate-200 px-4 py-3 text-sm font-semibold text-slate-600 hover:bg-slate-50"
+                            >
+                                Reset
+                            </button>
+
+                        </div>
+                    </form>
 
                     <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
 

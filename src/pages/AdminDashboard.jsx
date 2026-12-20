@@ -656,6 +656,18 @@ export default function AdminDashboard() {
           />
 
           <StatCard
+            label="Total reports"
+            value={stats.total_reports}
+            icon={FileText}
+          />
+
+          <StatCard
+            label="Active outage areas"
+            value={stats.active_outage_areas}
+            icon={Zap}
+          />
+
+          <StatCard
             label="Active reports"
             value={stats.active_reports}
             icon={Activity}
