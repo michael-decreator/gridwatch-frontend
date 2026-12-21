@@ -1,4 +1,4 @@
-
+﻿
 import { useState, useEffect, useRef } from 'react'
 
 import {
@@ -137,31 +137,6 @@ function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200 bg-white">
-
-      {/* Top information bar */}
-      <div className="bg-brand-900 text-white">
-
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-5 py-2 lg:px-8">
-
-          <div className="flex items-center gap-3">
-
-            {/* Ghana flag colours */}
-            <div className="flex overflow-hidden rounded-sm">
-              <span className="h-3 w-2 bg-red-600" />
-              <span className="h-3 w-2 bg-yellow-400" />
-              <span className="h-3 w-2 bg-green-600" />
-            </div>
-
-          </div>
-
-          <div className="hidden items-center gap-2 text-xs text-white/70 sm:flex">
-            <Globe2 size={14} />
-            Ghana
-          </div>
-
-        </div>
-
-      </div>
 
       {/* Main navigation */}
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-5 px-5 lg:px-8">
@@ -526,3 +501,4 @@ function Navbar() {
 }
 
 export default Navbar
+
