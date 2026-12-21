@@ -298,21 +298,33 @@ Deploying the frontend on GitHub Pages required additional configuration for the
 
 ## AI Accountability and Attribution Log
 
-ChatGPT was used throughout the development of GridWatch-GH. It helped with planning, generating code, explaining technical concepts, troubleshooting errors and preparing deployment instructions.
+AI was used as a development assistant throughout this project,
+mainly for code guidance, troubleshooting, debugging and technical
+explanations. I was responsible for implementing the application,
+making design decisions, integrating its components, testing its
+functionality and configuring its deployment.
 
-| AI Tool | Task | Student Contribution and Verification |
-
-| ChatGPT | Project planning and system structure | Followed the examination requirements and reviewed the proposed features. |
-| ChatGPT | React components and interface development | Implemented the supplied code locally, reviewed the interface and requested design changes. |
-| ChatGPT | Backend and database development | Configured the database, executed SQL queries and tested API endpoints. |
-| ChatGPT | Authentication and access control | Tested registration, login and administrator access using different accounts. |
-| ChatGPT | Debugging and troubleshooting | Identified errors during testing, shared error messages and applied suggested corrections. |
-| ChatGPT | Deployment assistance | Created the GitHub repositories, configured Render and GitHub Pages, and tested the deployed application. |
-| ChatGPT | Documentation | Used AI assistance to organise and draft the project documentation. |
+| Area | AI Assistance | My Contribution |
+|---|---|---|
+| Page Development | Assisted with React code and component structure. | Implemented the Home, About, Login, Registration, Outages, Profile and Safety Centre pages, integrating the supplied code into the application. |
+| User Interface | Provided suggestions and CSS guidance. | Selected and refined the page layouts, cards, navigation, typography and colour scheme. |
+| Authentication | Assisted with authentication logic and protected routes. | Integrated the sign-in and registration pages and tested authentication using different accounts. |
+| Backend Development | Assisted with Express routes and API logic. | Configured the backend, integrated the APIs and tested their functionality. |
+| Database | Provided SQL guidance and helped debug queries. | Created and configured the PostgreSQL database, managed demonstration accounts and verified database records. |
+| Testing and Debugging | Suggested solutions to errors encountered during development. | Identified issues through manual testing, applied corrections and verified the results. |
+| Deployment | Provided deployment instructions and troubleshooting guidance. | Configured GitHub repositories, GitHub Pages, Render and the hosted PostgreSQL database. |
+| Documentation | Assisted with organising and drafting documentation. | Reviewed the documentation to ensure it reflected the project and its implemented features. |
 
 ### Personal Reflection
 
-One of the challenges I faced was connecting the deployed frontend to the backend. I tested the backend separately and checked the errors before applying the recommended CORS configuration changes. This helped me understand that deploying an application successfully does not automatically mean that all its components are communicating properly.
+One design decision I made was to change the original green colour
+scheme to a blue-grey palette to give GridWatch-GH a more distinct
+identity. I also encountered difficulties connecting the deployed
+frontend to the backend, but through testing and troubleshooting,
+I gained a better understanding of how the different parts of a
+full-stack application communicate. This project helped me develop
+practical experience in building, testing and deploying a complete
+web application.
 
 ## Current Limitations
 
