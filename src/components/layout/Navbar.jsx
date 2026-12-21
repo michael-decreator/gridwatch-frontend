@@ -152,10 +152,6 @@ function Navbar() {
               <span className="h-3 w-2 bg-green-600" />
             </div>
 
-            <span className="text-[10px] font-medium text-white/80 sm:text-xs">
-              Independent community electricity monitoring
-            </span>
-
           </div>
 
           <div className="hidden items-center gap-2 text-xs text-white/70 sm:flex">
