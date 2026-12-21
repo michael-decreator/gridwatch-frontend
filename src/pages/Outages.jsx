@@ -1733,7 +1733,7 @@ export default function Outages() {
                             </h3>
 
                             <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                                GridWatch-GH is an independent,
+                                GridWatch GH is an independent,
                                 community-powered electricity monitoring
                                 platform. Statistics represent submitted
                                 reports, not independently measured

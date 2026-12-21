@@ -1,12 +1,12 @@
-# GridWatch-GH — Frontend
+# GridWatch GH — Frontend
 
 ## Project Overview
 
-GridWatch-GH is a community-based web application developed to help people in Ghana stay informed about power outages and electricity conditions in their communities.
+GridWatch GH is a community-based web application developed to help people in Ghana stay informed about power outages and electricity conditions in their communities.
 
 Power interruptions can make it difficult for students, households and small businesses to plan their daily activities. People often have to rely on friends, neighbours or social media to find out whether electricity is available in a particular area.
 
-The idea behind GridWatch-GH is to provide a central platform where people can report power outages, check electricity conditions in different areas and confirm reports shared by other users.
+The idea behind GridWatch GH is to provide a central platform where people can report power outages, check electricity conditions in different areas and confirm reports shared by other users.
 
 The application also provides safety and energy-saving tips to help users make better decisions about electricity usage and backup power. Administrators can manage reports, verify information, manage users and publish safety advisories.
 
@@ -139,7 +139,7 @@ GitHub Actions is also used to automatically build and deploy the frontend when 
 
 ## System Architecture
 
-GridWatch-GH uses a three-tier architecture.
+GridWatch GH uses a three-tier architecture.
 
 The frontend handles the user interface and allows users to interact with the application. It communicates with the backend through REST API requests.
 
@@ -318,7 +318,7 @@ functionality and configuring its deployment.
 ### Personal Reflection
 
 One design decision I made was to change the original green colour
-scheme to a blue-grey palette to give GridWatch-GH a more distinct
+scheme to a blue-grey palette to give GridWatch GH a more distinct
 identity. I also encountered difficulties connecting the deployed
 frontend to the backend, but through testing and troubleshooting,
 I gained a better understanding of how the different parts of a
@@ -346,7 +346,7 @@ Possible improvements include:
 
 ## Conclusion
 
-GridWatch-GH was developed to provide a practical way for communities to share information about electricity conditions.
+GridWatch GH was developed to provide a practical way for communities to share information about electricity conditions.
 
 The project combines frontend development, backend development, database management, authentication and cloud deployment into a single web application.
 

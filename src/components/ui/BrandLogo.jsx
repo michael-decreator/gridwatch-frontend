@@ -33,7 +33,7 @@ function BrandLogo({ light = false }) {
             light ? 'text-white' : 'text-brand-700'
           }`}
         >
-          GridWatch-GH
+          GridWatch GH
         </span>
 
         <span

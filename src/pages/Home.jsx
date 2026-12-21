@@ -250,7 +250,7 @@ function Home() {
                   </p>
 
                   <p className="mt-1 text-xs text-white/60">
-                    Ghana · GridWatch-GH
+                    Ghana · GridWatch GH
                   </p>
                 </div>
 

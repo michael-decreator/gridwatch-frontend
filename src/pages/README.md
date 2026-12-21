@@ -1,9 +1,9 @@
 
-# GridWatch-GH
+# GridWatch GH
 
 ## Overview
 
-GridWatch-GH is a community-driven electricity
+GridWatch GH is a community-driven electricity
 monitoring and reporting platform designed to help
 residents in Ghana stay informed about electricity
 interruptions in their communities.
@@ -58,7 +58,7 @@ Database:
 
 ## System Architecture
 
-GridWatch-GH uses a three-tier architecture:
+GridWatch GH uses a three-tier architecture:
 
 1. Presentation layer: React frontend
 2. Application layer: Express.js REST API
@@ -148,6 +148,6 @@ The accuracy of community reports is not guaranteed.
 
 ## Disclaimer
 
-GridWatch-GH is an independent community reporting
+GridWatch GH is an independent community reporting
 platform developed as an academic software project.
 It is not an official electricity utility service.

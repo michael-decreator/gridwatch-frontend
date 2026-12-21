@@ -746,7 +746,7 @@ export default function Safety() {
         )}
 
         <p className="mt-8 text-center text-xs leading-6 text-slate-500">
-          GridWatch-GH provides general community safety information.
+          GridWatch GH provides general community safety information.
           It is not a substitute for professional electrical assistance
           or emergency services.
         </p>

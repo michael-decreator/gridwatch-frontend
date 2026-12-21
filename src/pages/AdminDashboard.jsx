@@ -1464,7 +1464,7 @@ export default function AdminDashboard() {
                 <div>
 
                   <p className="font-display font-extrabold">
-                    GridWatch-GH
+                    GridWatch GH
                   </p>
 
                   <p className="text-xs text-white/50">
@@ -1644,7 +1644,7 @@ export default function AdminDashboard() {
           )}
 
           <p className="mt-8 text-center text-xs text-slate-400">
-            GridWatch-GH · Restricted administrator workspace
+            GridWatch GH · Restricted administrator workspace
           </p>
 
         </main>

@@ -195,7 +195,7 @@ function Report() {
           </Link>
 
           <p className="mt-7 text-xs font-bold uppercase tracking-[0.18em] text-gold">
-            GridWatch-GH / Contribute
+            GridWatch GH / Contribute
           </p>
 
           <h1 className="mt-4 text-3xl font-extrabold tracking-tight sm:text-5xl">
@@ -603,7 +603,7 @@ function Report() {
 
                 <p className="mt-3 text-center text-xs leading-relaxed text-slate-500">
                   Your report will be publicly visible
-                  to the GridWatch-GH community.
+                  to the GridWatch GH community.
                 </p>
 
               </div>

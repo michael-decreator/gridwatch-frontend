@@ -264,7 +264,7 @@ function Register() {
                 </h2>
 
                 <p className="mt-4 max-w-sm text-sm leading-relaxed text-slate-500">
-                  Your GridWatch-GH account has been
+                  Your GridWatch GH account has been
                   created successfully. You can now sign in.
                 </p>
 
@@ -291,7 +291,7 @@ function Register() {
                 </h2>
 
                 <p className="mt-3 text-sm text-slate-500">
-                  Join GridWatch-GH and keep your community informed.
+                  Join GridWatch GH and keep your community informed.
                 </p>
 
                 {error && (
@@ -564,7 +564,7 @@ function Register() {
 
         <div className="mt-7 flex flex-wrap justify-between gap-3 text-xs text-slate-500">
 
-          <p>© {new Date().getFullYear()} GridWatch-GH</p>
+          <p>© {new Date().getFullYear()} GridWatch GH</p>
 
           <p>Keeping communities informed.</p>
 

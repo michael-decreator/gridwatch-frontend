@@ -295,7 +295,7 @@ function Login() {
 
               <p className="mt-3 text-sm leading-relaxed text-slate-500">
 
-                Sign in to continue to GridWatch-GH.
+                Sign in to continue to GridWatch GH.
 
               </p>
 
@@ -483,7 +483,7 @@ function Login() {
         <div className="mt-7 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500">
 
           <p>
-            © {new Date().getFullYear()} GridWatch-GH
+            © {new Date().getFullYear()} GridWatch GH
           </p>
 
           <p>

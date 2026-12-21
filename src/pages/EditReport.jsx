@@ -638,7 +638,7 @@ function EditReportContent({ id, user }) {
           </Link>
 
           <p className="mt-7 text-xs font-bold uppercase tracking-[0.18em] text-gold">
-            GridWatch-GH / Report management
+            GridWatch GH / Report management
           </p>
 
           <h1 className="mt-4 text-3xl font-extrabold tracking-tight sm:text-5xl">

@@ -88,7 +88,7 @@ export default function About() {
 
             <Zap size={16} className="text-gold" />
 
-            About GridWatch-GH
+            About GridWatch GH
 
           </div>
 
@@ -104,7 +104,7 @@ export default function About() {
 
           <p className="mt-6 max-w-2xl text-base leading-8 text-white/75">
 
-            GridWatch-GH is a community-driven electricity
+            GridWatch GH is a community-driven electricity
             monitoring platform designed to help residents
             share power outage information, stay informed
             and make better everyday decisions.
@@ -189,7 +189,7 @@ export default function About() {
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
 
-            GridWatch-GH promotes responsible reporting,
+            GridWatch GH promotes responsible reporting,
             community collaboration, electrical safety
             and transparent platform management.
 
@@ -212,7 +212,7 @@ export default function About() {
             </p>
 
             <h2 className="mt-3 text-3xl font-extrabold text-brand-900">
-              What GridWatch-GH offers
+              What GridWatch GH offers
             </h2>
 
             <p className="mt-4 text-sm leading-7 text-slate-500">
@@ -311,7 +311,7 @@ export default function About() {
     </p>
 
     <h2 className="mt-3 text-3xl font-extrabold text-brand-900">
-      Why GridWatch-GH matters
+      Why GridWatch GH matters
     </h2>
 
     <p className="mt-4 max-w-2xl text-sm leading-7 text-slate-600">
@@ -391,7 +391,7 @@ export default function About() {
 
           <p className="mt-4 text-sm leading-7 text-slate-600">
 
-            GridWatch-GH is an academic software development
+            GridWatch GH is an academic software development
             project that demonstrates the application of
             frontend development, backend development,
             relational databases, authentication and
@@ -407,7 +407,7 @@ export default function About() {
 
             <p className="mt-2 text-sm leading-7 text-amber-800">
 
-              GridWatch-GH is an independent community
+              GridWatch GH is an independent community
               reporting platform and is not an official
               electricity utility service. Community reports
               may not always reflect current electricity

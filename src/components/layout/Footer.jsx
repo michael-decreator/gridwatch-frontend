@@ -68,14 +68,14 @@ function Footer() {
           </h3>
 
           <p className="text-sm leading-relaxed text-white/60">
-            Electricity information on GridWatch-GH is
+            Electricity information on GridWatch GH is
             submitted by community members. Reports may
             not represent official electricity provider
             information or current conditions.
           </p>
 
           <p className="mt-4 text-sm leading-relaxed text-white/60">
-            GridWatch-GH is an independent platform and
+            GridWatch GH is an independent platform and
             is not affiliated with an electricity
             distribution provider.
           </p>
@@ -89,7 +89,7 @@ function Footer() {
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-3 px-6 py-5 text-xs text-white/50 sm:flex-row lg:px-8">
 
           <p>
-            © {new Date().getFullYear()} GridWatch-GH.
+            © {new Date().getFullYear()} GridWatch GH.
             All rights reserved.
           </p>
 

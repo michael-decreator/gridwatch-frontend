@@ -744,7 +744,7 @@ function ReportDetailsContent({ id }) {
           </Link>
 
           <p className="mt-7 text-xs font-bold uppercase tracking-[0.18em] text-gold">
-            GridWatch-GH / Report details
+            GridWatch GH / Report details
           </p>
 
           <h1 className="mt-4 break-words text-3xl font-extrabold tracking-tight sm:text-5xl">
@@ -880,7 +880,7 @@ function ReportDetailsContent({ id }) {
 
                       <p className="mt-1 text-xs leading-relaxed text-slate-600">
                         This report has been marked as verified
-                        by a GridWatch-GH administrator.
+                        by a GridWatch GH administrator.
                       </p>
 
                     </div>
@@ -961,7 +961,7 @@ function ReportDetailsContent({ id }) {
                 </h2>
 
                 <p className="mt-2 text-xs leading-relaxed text-slate-600">
-                  GridWatch-GH provides community-reported
+                  GridWatch GH provides community-reported
                   electricity information. Reports describe
                   conditions at the time of submission and
                   may not reflect current electricity supply
