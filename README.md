@@ -36,8 +36,8 @@ Two demonstration accounts have been created to make it easier to test the appli
 
 | Account Type | Email | Password |
 
-| Standard User | demo@gridwatch.example | Provided privately with the submission |
-| Administrator | demo.admin@gridwatch.example | Provided privately with the submission |
+| Standard User | demo@gridwatch.example | Provided privately with the submission on Kosi|
+| Administrator | demo.admin@gridwatch.example | Provided privately with the submission on Kosi|
 
 The standard user account can be used to submit reports, confirm community reports, manage personal information and access safety tips.
 
