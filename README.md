@@ -22,7 +22,7 @@ The application also provides safety and energy-saving tips to help users make b
 ## Deployment and Repository Links
 
 | Resource | Link |
-|---|---|
+
 | Live Website | https://michael-decreator.github.io/gridwatch-frontend/ |
 | Backend API | https://gridwatch-backend-kqgu.onrender.com/ |
 | Frontend Repository | https://github.com/michael-decreator/gridwatch-frontend |
@@ -35,7 +35,7 @@ The frontend is hosted on GitHub Pages, while the backend and PostgreSQL databas
 Two demonstration accounts have been created to make it easier to test the application.
 
 | Account Type | Email | Password |
-|---|---|---|
+
 | Standard User | demo@gridwatch.example | Provided privately with the submission |
 | Administrator | demo.admin@gridwatch.example | Provided privately with the submission |
 
@@ -147,7 +147,7 @@ The backend handles authentication, report management, safety tips, administrato
 
 PostgreSQL stores user accounts, outage reports, community confirmations, bookmarks, safety tips and moderation records.
 
-```
+
 React Frontend (GitHub Pages)
               |
               | HTTPS / REST API
@@ -157,7 +157,7 @@ Node.js and Express Backend (Render)
               | Database Queries
               |
 PostgreSQL Database (Render)
-```
+
 
 ## Local Installation
 
@@ -174,21 +174,21 @@ The backend must also be running if the frontend is being connected to a local d
 
 ### Step 1: Clone the Repository
 
-```bash
+   bash
 git clone https://github.com/michael-decreator/gridwatch-frontend.git
-```
+
 
 ### Step 2: Open the Project Folder
 
-```bash
+   bash
 cd gridwatch-frontend
-```
+
 
 ### Step 3: Install Dependencies
 
-```bash
+   bash
 npm ci
-```
+
 
 ### Step 4: Configure the Environment
 
@@ -196,35 +196,34 @@ Create a `.env` file in the root of the frontend project.
 
 For a locally running backend, add:
 
-```env
+   env
 VITE_API_URL=http://localhost:5000/api
-```
+
 
 To connect the local frontend to the deployed backend instead, use:
 
-```env
+   env
 VITE_API_URL=https://gridwatch-backend-kqgu.onrender.com/api
-```
 
 ### Step 5: Start the Application
 
-```bash
+   bash
 npm run dev
-```
+
 
 Open the local address displayed in the terminal.
 
 ### Step 6: Build for Production
 
-```bash
+   bash
 npm run build
-```
+
 
 To preview the production build locally:
 
-```bash
+   bash
 npm run preview
-```
+
 
 ## How to Use the Application
 
@@ -261,7 +260,7 @@ Administrators have access to a separate dashboard where they can manage reports
 The application was tested locally during development and again after deployment.
 
 | Test | Result |
-|---|---|
+
 | Homepage and navigation | Passed |
 | User registration and login | Passed |
 | Outage report submission | Passed |
@@ -302,7 +301,7 @@ Deploying the frontend on GitHub Pages required additional configuration for the
 ChatGPT was used throughout the development of GridWatch-GH. It helped with planning, generating code, explaining technical concepts, troubleshooting errors and preparing deployment instructions.
 
 | AI Tool | Task | Student Contribution and Verification |
-|---|---|---|
+
 | ChatGPT | Project planning and system structure | Followed the examination requirements and reviewed the proposed features. |
 | ChatGPT | React components and interface development | Implemented the supplied code locally, reviewed the interface and requested design changes. |
 | ChatGPT | Backend and database development | Configured the database, executed SQL queries and tested API endpoints. |

@@ -1,29 +1,35 @@
-
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 @import "tailwindcss";
 
-@theme {
-  --color-brand-50: #edf4ef;
-  --color-brand-100: #dce9df;
-  --color-brand-500: #36765b;
-  --color-brand-600: #24563f;
-  --color-brand-700: #173f32;
-  --color-brand-800: #102c23;
-  --color-brand-900: #0c211a;
+/* GridWatch-GH colour palette */
 
-  --color-gold: #e5c66e;
-  --color-paper: #f6f7f4;
-  --color-ink: #202c25;
+@theme {
+  --color-brand-50: #edf5fc;
+  --color-brand-100: #BDDDFC;
+  --color-brand-200: #a7cce9;
+  --color-brand-300: #88BDF2;
+  --color-brand-400: #6A89A7;
+  --color-brand-500: #526e89;
+  --color-brand-600: #425b73;
+  --color-brand-700: #384959;
+  --color-brand-800: #2d3d4c;
+  --color-brand-900: #233342;
+
+  --color-gold: #88BDF2;
+  --color-paper: #f2f6fa;
+  --color-ink: #263747;
 
   --font-sans: "DM Sans", Arial, sans-serif;
   --font-display: "Manrope", Arial, sans-serif;
 }
 
+/* Global typography and page colours */
+
 :root {
   font-family: "DM Sans", Arial, sans-serif;
-  color: #202c25;
-  background: #f6f7f4;
+  color: #263747;
+  background: #f2f6fa;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -34,11 +40,21 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
 }
+
+#root {
+  min-height: 100vh;
+}
+
+/* Headings */
 
 h1,
 h2,
@@ -46,6 +62,8 @@ h3,
 h4 {
   font-family: "Manrope", Arial, sans-serif;
 }
+
+/* Form elements */
 
 button,
 input,
@@ -68,20 +86,24 @@ input {
   -webkit-tap-highlight-color: transparent;
 }
 
+/* Keyboard navigation */
+
 :focus-visible {
-  outline: 3px solid #36765b;
+  outline: 3px solid #6A89A7;
   outline-offset: 4px;
 }
 
+/* Selected text */
+
 ::selection {
-  background: #e5c66e;
-  color: #102c23;
+  background: #BDDDFC;
+  color: #384959;
 }
 
-html {
-  scroll-behavior: smooth;
-}
+/* Existing accent buttons */
 
-#root {
-  min-height: 100vh;
+@media (hover: hover) {
+  .bg-gold.hover\:bg-yellow-300:hover {
+    background-color: #BDDDFC;
+  }
 }
